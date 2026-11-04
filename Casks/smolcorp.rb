@@ -1,6 +1,6 @@
 cask "smolcorp" do
-  version "1.12.1"
-  sha256 "0724fea8a639b8bcf30f18c4f9ec0420e0305e7b10b1b5036dcb22c646ec0e7b"
+  version "1.24.1"
+  sha256 "8fc87219ea5d61321f81ec6b9091a097cd8a8e862d1676a917e67f4fc8203ec1"
 
   url "https://github.com/Sauzze/smolcorp/releases/download/v#{version}/Smolcorp.zip"
   name "Smolcorp"
