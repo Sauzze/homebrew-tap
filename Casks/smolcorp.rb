@@ -1,6 +1,6 @@
 cask "smolcorp" do
-  version "1.24.1"
-  sha256 "8fc87219ea5d61321f81ec6b9091a097cd8a8e862d1676a917e67f4fc8203ec1"
+  version "1.24.2"
+  sha256 "454f68d8ec3a49067b525be33a4df554d72a5e0ef01128de98a842aa52cb98a9"
 
   url "https://github.com/Sauzze/smolcorp/releases/download/v#{version}/Smolcorp.zip"
   name "Smolcorp"
@@ -25,12 +25,7 @@ cask "smolcorp" do
   ]
 
   caveats <<~EOS
-    Smolcorp isn't notarised by Apple. The first time you open it, and after
-    each update, macOS says it can't check it for malicious software: click
-    Done, then go to System Settings > Privacy & Security and click Open
-    Anyway next to Smolcorp.
-
-    After each update, also turn Smolcorp back on under
+    After each update, turn Smolcorp back on under
     System Settings > Privacy & Security > Accessibility.
   EOS
 end
